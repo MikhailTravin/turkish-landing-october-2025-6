@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Главная страница</title>
+	{% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+	<div class="main-wrapper-outer">
+		{% include 'blocks/header.njk' %}
+		<main class="main">
+
+			<div class="block-main-home">
+				<div class="container">
+					<div class="block-main-home__content">
+						<img src="img/image2.webp" alt="" class="block-main-home__bg1">
+						<div class="block-main-home__images desc">
+							<img src="img/image1.webp" alt="">
+						</div>
+						<div class="block-main-home__body">
+							<div class="block-main-home__top">
+								<img src="img/icon/logo.svg" alt="" class="block-main-home__logo">
+								<img src="img/icon/logo-mob.svg" alt="" class="block-main-home__logo-mob">
+								<div class="block-main-home__text">
+									Бесплатный гид от школы «Диалог»
+								</div>
+								<div class="block-main-home__line"></div>
+								<h1 class="title1">
+									5 ошибок, которые выдают
+									туриста: <span>говорите</span>
+									на турецком <Span>как местный</Span>
+								</h1>
+								<p>
+									Есть 5 типичных ошибок, которые делают 90% русскоговорящих при изучении турецкого.
+								</p>
+								<div class="block-main-home__images mob">
+									<img src="img/image1.webp" alt="">
+								</div>
+							</div>
+							<div class="block-main-home__buttons">
+								<a href="#" data-popup="#cons" class="btn">
+									СКАЧАТЬ БЕСПЛАТНО
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-benefits1">
+				<div class="container">
+					<h2 class="title2">
+						Внутри гида – советы и секреты, <span>как заговорить легко и естественно</span>
+					</h2>
+					<div class="block-benefits1__body">
+						<div class="block-benefits1__column">
+							<div class="block-benefits1__number">
+								<svg width="28" height="58" viewBox="0 0 28 58" fill="none"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M10.7143 57.6923V5.85165L17.7198 12.6099H0V0H27.033V57.6923H10.7143Z"
+										fill="#3035C4" />
+								</svg>
+							</div>
+							<div class="block-benefits1__text">
+								<div class="block-benefits1__title">5 ключевых звуков,</div>
+								<p>
+									которые русскоговорящие произносят неправильно — с точными техниками исправления
+								</p>
+							</div>
+						</div>
+						<div class="block-benefits1__column">
+							<div class="block-benefits1__number">
+								<svg width="48" height="59" viewBox="0 0 48 59" fill="none"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M2.96703 58.8462V48.6264L24.5604 28.4341C26.0989 27.0055 27.2253 25.7418 27.9396 24.6429C28.7088 23.544 29.2033 22.5549 29.4231 21.6758C29.6978 20.7418 29.8352 19.8901 29.8352 19.1209C29.8352 17.2527 29.2033 15.7967 27.9396 14.7527C26.7308 13.7088 24.8901 13.1868 22.4176 13.1868C20.3297 13.1868 18.3791 13.6538 16.5659 14.5879C14.7527 15.522 13.2692 16.9231 12.1154 18.7912L0 12.033C2.14286 8.4066 5.24725 5.49451 9.31319 3.2967C13.3791 1.0989 18.2418 0 23.9011 0C28.3516 0 32.2527 0.714286 35.6044 2.14286C38.956 3.57143 41.5659 5.60439 43.4341 8.24176C45.3571 10.8791 46.3187 13.9835 46.3187 17.5549C46.3187 19.4231 46.0714 21.2912 45.5769 23.1593C45.0824 24.9725 44.1209 26.9231 42.6923 29.011C41.3187 31.044 39.2582 33.3242 36.511 35.8516L19.3681 51.6758L16.6484 45.9066H47.8846V58.8462H2.96703Z"
+										fill="#3035C4" />
+								</svg>
+							</div>
+							<div class="block-benefits1__text">
+								<div class="block-benefits1__title">
+									Грамматические ловушки,
+								</div>
+								<p>
+									из-за которых ваша речь звучит неестественно для турок
+								</p>
+							</div>
+						</div>
+						<div class="block-benefits1__column">
+							<div class="block-benefits1__number">
+								<svg width="48" height="59" viewBox="0 0 48 59" fill="none"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M22.4176 58.8462C18.4066 58.8462 14.3956 58.3517 10.3846 57.3626C6.42857 56.3736 2.96703 54.9725 0 53.1593L5.93407 40.8791C8.24176 42.4176 10.7967 43.5989 13.5989 44.4231C16.456 45.2473 19.2308 45.6593 21.9231 45.6593C24.7253 45.6593 26.9506 45.1374 28.5989 44.0934C30.2473 43.0494 31.0714 41.5659 31.0714 39.6429C31.0714 37.9396 30.3846 36.5934 29.011 35.6044C27.6374 34.5604 25.3846 34.0385 22.2527 34.0385H15.4121V23.7363L30.9066 7.0055L32.4725 12.6099H2.96703V0H44.6703V10.2198L29.1758 26.9506L21.1813 22.4176H25.6319C32.8297 22.4176 38.2692 24.0385 41.9505 27.2802C45.6868 30.467 47.5549 34.5879 47.5549 39.6429C47.5549 42.9396 46.6484 46.044 44.8352 48.956C43.0769 51.8681 40.3571 54.2582 36.6758 56.1264C32.9945 57.9396 28.2418 58.8462 22.4176 58.8462Z"
+										fill="#3035C4" />
+								</svg>
+							</div>
+							<div class="block-benefits1__text">
+								<div class="block-benefits1__title">Простые упражнения</div>
+								<p>
+									для быстрой коррекции — начнёте звучать естественнее уже через 2-3 дня практики
+								</p>
+							</div>
+						</div>
+						<div class="block-benefits1__column">
+							<div class="block-benefits1__number">
+								<svg width="55" height="58" viewBox="0 0 55 58" fill="none"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M0 46.6483V36.0165L25.8791 0H42.7747L17.6374 36.0165L9.89011 33.7088H54.9725V46.6483H0ZM30.4945 57.6923V46.6483L30.989 33.7088V23.9011H46.4011V57.6923H30.4945Z"
+										fill="#3035C4" />
+								</svg>
+							</div>
+							<div class="block-benefits1__text">
+								<div class="block-benefits1__title">Реальные примеры ошибок</div>
+								<p>
+									из практики 20 000 студентов школы «Диалог» за 20 лет
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-result">
+				<div class="container">
+					<div class="block-result__content">
+						<div class="block-result__title">Результат после применения знаний из гида:</div>
+						<div class="block-result__body">
+							<div class="block-result__image">
+								<img loading="lazy" src="img/image3.webp" alt="">
+							</div>
+							<div class="block-result__right">
+								<ul>
+									<li>
+										<div class="block-result__icon">
+											<img loading="lazy" src="img/icon/check1.svg" alt="">
+										</div>
+										<span>Турки перестанут переходить с вами на английский</span>
+									</li>
+									<li>
+										<div class="block-result__icon">
+											<img loading="lazy" src="img/icon/check1.svg" alt="">
+										</div>
+										<span>Местные начнут воспринимать вас серьёзнее и уважительнее</span>
+									</li>
+									<li>
+										<div class="block-result__icon">
+											<img loading="lazy" src="img/icon/check1.svg" alt="">
+										</div>
+										<span>Ваша речь станет звучать естественно и «по-турецки»</span>
+									</li>
+									<li>
+										<div class="block-result__icon">
+											<img loading="lazy" src="img/icon/check1.svg" alt="">
+										</div>
+										<span>Сэкономите месяцы на исправлении ошибок методом проб и ошибок</span>
+									</li>
+								</ul>
+								<form action="#" class="block-result__form">
+									<div class="block-result__text">
+										Введите ваш email — пришлём гид в течение 2 минут:
+									</div>
+									<div class="block-result__inputs">
+										<input autocomplete="off" type="text" name="form[]" data-error="Ошибка"
+											placeholder="E-mail">
+										<button type="submit" class="btn">Получить бесплатный гид</button>
+									</div>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-descr1">
+				<div class="container">
+					<div class="block-descr1__content">
+						<img loading="lazy" src="img/image4.webp" alt="">
+						<div class="block-descr1__right">
+							<div class="block-descr1__text">
+								Школа турецкого языка «Диалог» — 20 лет преподавания, более 20 000 выпускников. Мы знаем
+								типичные ошибки русскоговорящих студентов и знаем, как их быстро исправить.
+							</div>
+							<p>
+								Этот гид основан на реальной практике — мы собрали ошибки, которые встречаются чаще
+								всего, и создали простую систему их исправления.
+							</p>
+							<a href="#" data-popup="#cons" class="btn">Cкачать гид бесплатно</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-descr2">
+				<div class="container">
+					<div class="block-descr2__content">
+						<div class="block-descr2__top">
+							<img loading="lazy" src="img/image5.webp" alt="">
+							<p>
+								Никакого спама. Только практичные материалы по турецкому языку.
+							</p>
+						</div>
+						<div class="block-descr2__text">
+							Так лучше?
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</main>
+		{% include 'blocks/footer.njk' %}
+	</div>
+	<div id="cons" aria-hidden="true" class="popup popup-form">
+		<div class="popup__wrapper">
+			<div class="popup__content">
+				<button data-close type="button" class="popup__close">
+					<img src="img/icon/close2.svg" alt="">
+				</button>
+				<div class="popup-form popup-form1 popup-form2">
+					<a href="#" class="popup-form__logo">
+						<img loading="lazy" src="img/icon/logo-mob.svg" alt="">
+					</a>
+					<form action="#" class="popup-form__form">
+						<div class="popup-form__top">
+							<div class="popup-form__title">
+								Cкачать гид
+							</div>
+						</div>
+						<div class="popup-form__inputs">
+							<input autocomplete="off" type="text" name="form[]" placeholder="Ирина">
+							<input data-required="email" autocomplete="off" type="text" name="form[]"
+								placeholder="test@mail.ru">
+							<input autocomplete="off" type="text" name="form[]" placeholder="+90 (999) 999-99-99">
+						</div>
+						<div class="checkbox">
+							<input data-required id="c_1" class="checkbox__input" type="checkbox" value="1"
+								name="form[1]">
+							<label for="c_1" class="checkbox__label">
+								<span class="checkbox__icon">
+									<img src="img/icon/check.svg" alt="">
+								</span>
+								<span class="checkbox__text">
+									Соглашаюсь на обработку моих персональных данных в соответствии с <a
+										href="#">условиями</a>
+								</span>
+							</label>
+						</div>
+						<button type="submit" class="btn">Отправить</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'blocks/scripts.njk' %}
+</body>
+
+</html>
